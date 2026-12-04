@@ -1,25 +1,25 @@
 class Easement < Formula
   desc "Architecture quality gate for polyglot codebases"
   homepage "https://github.com/mokevnin/easement"
-  version "0.11.2"
+  version "0.11.3"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/mokevnin/easement/releases/download/v0.11.2/easement-aarch64-apple-darwin.tar.xz"
-      sha256 "851aea66fc23fc0fd59765dec740d7eb11f1880c0ade32ec188e7cf39644bd45"
+      url "https://github.com/mokevnin/easement/releases/download/v0.11.3/easement-aarch64-apple-darwin.tar.xz"
+      sha256 "a0b864d3b89ccc0fd7d1d7c091179bf65216c8aae8777b3d92888bf1c16a440a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mokevnin/easement/releases/download/v0.11.2/easement-x86_64-apple-darwin.tar.xz"
-      sha256 "c06b311f22d2c148749ff6c97612291d3cfced2dda36007cfad581924c1e28e8"
+      url "https://github.com/mokevnin/easement/releases/download/v0.11.3/easement-x86_64-apple-darwin.tar.xz"
+      sha256 "35331b48809ea63739704217813e38ba544ace0107257d65f800bbc53b763633"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/mokevnin/easement/releases/download/v0.11.2/easement-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ab1896bd4b23ad87f7f37510faf1ad4b8ae55a5bd5b696043a7209a350628039"
+      url "https://github.com/mokevnin/easement/releases/download/v0.11.3/easement-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e00853353bd8ec005f386bd2ce7cd2707e27b43450e49bc137f0fad14f2d39e8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/mokevnin/easement/releases/download/v0.11.2/easement-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0f1796c048b4ea57418c72321fb38a83c7d7734b918dca76a4a700c410387a4a"
+      url "https://github.com/mokevnin/easement/releases/download/v0.11.3/easement-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "a72d487641c00ac18be122a6a224f2b4420d833daacf62512f18220b317a5b36"
     end
   end
   license "MIT"
